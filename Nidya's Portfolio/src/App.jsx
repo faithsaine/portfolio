@@ -1,5 +1,5 @@
 import "./App.css";
-import { useState, useEffect } from "react";
+import { useState } from "react";
 
 import Navbar from "./sections/navbar";
 import Hero from "./sections/hero";
@@ -9,11 +9,8 @@ import Skills from "./sections/skills";
 import Contact from "./sections/contact";
 import Footer from "./sections/footer";
 
-import Loader from "./sections/loader";
-
 function App() {
   const [page, setPage] = useState("home");
-  const [loading, setLoading] = useState(true);
 
   function renderPage() {
     switch (page) {
@@ -32,23 +29,14 @@ function App() {
     }
   }
 
-  
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setLoading(false);
-    }, 1800); 
-
-    return () => clearTimeout(timer);
-  }, []);
-
   return (
     <div className="app">
       <div className="app-container">
-
-        {loading && <Loader />}
-
+        
+        
         <Navbar setPage={setPage} currentPage={page} />
 
+        
         <div key={page} className="app-content">
           {renderPage()}
         </div>
