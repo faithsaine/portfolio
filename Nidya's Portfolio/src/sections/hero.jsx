@@ -20,10 +20,6 @@ function Hero() {
               Crafting works with love and passion. ♡
             </p>
 
-            <div className="hero-buttons">
-              <button className="btn primary">View Work</button>
-              <button className="btn secondary">Contact Me</button>
-            </div>
           </div>
 
           
