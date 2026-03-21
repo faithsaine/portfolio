@@ -1,0 +1,33 @@
+.footer {
+  margin-top: 60px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  font-size: 14px;
+  color: #555;
+}
+
+/* Left icons */
+.footer-left {
+  display: flex;
+  gap: 16px;
+}
+
+.footer-left a {
+  color: #555;
+  font-size: 18px;
+  transition: 0.2s ease;
+}
+
+.footer-left a:hover {
+  color: #6366f1; /* nice accent */
+}
+
+/* Right text */
+.footer-right {
+  font-size: 13px;
+}
