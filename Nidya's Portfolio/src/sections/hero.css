@@ -38,7 +38,9 @@
 .image-wrapper {
   max-width: 320px; 
   width: 100%;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
 }
+
 
 .image-wrapper img {
   width: 100%;
