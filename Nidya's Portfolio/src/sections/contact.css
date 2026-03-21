@@ -3,7 +3,7 @@
 }
 
 .contact h2 {
-  color: #ff7aa2;
+  color: #333333;
 }
 
 .contact-info {
@@ -31,7 +31,7 @@
   border: none;
   border-radius: 8px;
 
-  background: #ff7aa2;
+  background: #888888;
   color: white;
 
   cursor: pointer;
