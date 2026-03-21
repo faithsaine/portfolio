@@ -7,6 +7,7 @@ import About from "./sections/about";
 import Projects from "./sections/projects";
 import Skills from "./sections/skills";
 import Contact from "./sections/contact";
+import Footer from "./sections/footer";
 
 function App() {
   const [page, setPage] = useState("home");
@@ -39,6 +40,8 @@ function App() {
         <div key={page} className="app-content">
           {renderPage()}
         </div>
+
+        <Footer />
 
       </div>
     </div>
