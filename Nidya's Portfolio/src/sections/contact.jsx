@@ -24,7 +24,7 @@ function Contact() {
       <div className="contact-info">
         <p>
           Email:{" "}
-          <a href="mailto:yelsniaf@email.com">yelsniaf@email.com</a>
+          <a href="mailto:yelsniaf@gmail.com">yelsniaf@gmail.com</a>
         </p>
         <p>
           Github:{" "}
