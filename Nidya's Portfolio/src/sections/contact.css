@@ -1,0 +1,43 @@
+.contact {
+  margin-top: 60px;
+}
+
+.contact h2 {
+  color: #ff7aa2;
+}
+
+.contact-info {
+  margin: 15px 0;
+  color: #444;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-family: inherit;
+}
+
+.contact-form button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+
+  background: #ff7aa2;
+  color: white;
+
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.contact-form button:hover {
+  opacity: 0.9;
+}

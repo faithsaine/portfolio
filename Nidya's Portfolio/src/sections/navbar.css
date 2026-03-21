@@ -1,0 +1,43 @@
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom: 1px solid #eee;
+}
+
+.nav-links{
+  display:flex;
+  gap:20px;
+}
+
+.nav-links button{
+  background:none;
+  border:none;
+
+  font-size:16px;
+  cursor:pointer;
+
+  color:#555;
+  transition:.2s;
+}
+
+.nav-links button:hover{
+  color:#6c8cff;
+  transform:translateY(-2px);
+}
+
+/* mobile */
+
+@media (max-width:600px){
+
+  .navbar{
+    flex-direction:column;
+    gap:10px;
+  }
+
+  .nav-links{
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+}
