@@ -7,7 +7,7 @@ function Hero() {
       <div className="hero-container">
         <div className="hero-grid">
 
-          {/* Text */}
+          
           <div className="hero-text">
             <h1>
               Hello, <br />

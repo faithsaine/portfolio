@@ -1,0 +1,14 @@
+.projects {
+  text-align: center;
+}
+
+.projects h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+
+.projects-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
