@@ -9,7 +9,7 @@ import Skills from "./sections/skills";
 import Contact from "./sections/contact";
 import Footer from "./sections/footer";
 
-import Loader from "./components/Loader";
+import Loader from "./sections/loader";
 
 function App() {
   const [page, setPage] = useState("home");
